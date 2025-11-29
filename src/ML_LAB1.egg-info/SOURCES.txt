@@ -5,6 +5,11 @@ src/ML_LAB1.egg-info/PKG-INFO
 src/ML_LAB1.egg-info/SOURCES.txt
 src/ML_LAB1.egg-info/dependency_links.txt
 src/ML_LAB1.egg-info/top_level.txt
+src/ML_LAB/components/Data_ingestion.py
+src/ML_LAB/components/Data_transformation.py
+src/ML_LAB/components/Data_validation.py
+src/ML_LAB/components/Model_evaluation.py
+src/ML_LAB/components/Model_training.py
 src/ML_LAB/components/__init__.py
 src/ML_LAB/config/__init__.py
 src/ML_LAB/config/configuration.py
