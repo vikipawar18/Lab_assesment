@@ -57,7 +57,7 @@ if submit_btn:
         'avg_price_per_room': [avg_price_per_room],
         'no_of_special_requests': [no_of_special_requests]
     }
-    
+       
     try:
         pipeline = PredictionPipeline()
         result = pipeline.predict(data)
